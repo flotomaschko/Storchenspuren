@@ -146,9 +146,9 @@ textarea { min-height: 140px; resize: vertical; }
 /* Eingebettete Hebamio-Anmeldung */
 .embed { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; }
 .embed-note { color: var(--muted); font-size: .95rem; }
-.embed iframe { width: 100%; height: 1500px; border: 0; border-radius: 12px; background: #fff; display: block; }
 .embed-fallback { font-size: .9rem; color: var(--muted); margin: 1rem 0 0; }
-@media (max-width: 760px) { .embed { padding: 1rem; } .embed iframe { height: 1800px; } }
+.embed-list { font-weight: 600; margin: 1rem 0 0; }
+.embed .facts { margin-top: .6rem; }
 
 /* Leistungen als Zeitleiste */
 .timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
